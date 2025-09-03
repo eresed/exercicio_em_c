@@ -1,0 +1,40 @@
+#include <bits/stdc++.h>
+
+using namespace std;
+
+int main()
+{
+    double valorCompra, valorFinal;
+    int opcao;
+
+    cout << "Digite o valor da compra: ";
+    cin >> valorCompra;
+
+    cout << "Escolha a forma de pagamento: " << endl;
+    cout << "1 - Pagamento a vista" << endl;
+    cout << "2 - Pagamento em 2 vezes (10 por cento de acrescimo)" << endl;
+    cout << "3 - Pagamento em 2 vezes (20 por cento de acrescimo)" << endl;
+    cout << "Digite a opcao desejada: ";
+    cin >> opcao;
+
+    if (opcao == 1)
+    {
+        valorFinal = valorCompra;
+    }
+    else if (opcao == 2)
+    {
+        valorFinal = valorCompra * 110 / 100;
+    }
+    else if (opcao == 3)
+    {
+        valorFinal = valorCompra * 120 / 100;
+    }
+    else
+    {
+        cout << "Opcao invalida!" << endl;
+    }
+    cout << fixed << setprecision(2);
+    cout << "O valor final a ser pago e: R$" << valorFinal;
+
+    return 0;
+}
