@@ -1,1 +1,49 @@
+#include <bits/stdc++.h>
 
+using namespace std;
+
+int main()
+{
+
+    double salario, novoSalario;
+    int cargo;
+    char continuar;
+    do
+    {
+        cout << "| Codigo |    Cargo    | Percentual de aumento |" << endl;
+        cout << "------------------------------------------------" << endl;
+        cout << "|  101   |   Gerente   |          10%          |" << endl;
+        cout << "------------------------------------------------" << endl;
+        cout << "|  102   | Engenheiro  |          20%          |" << endl;
+
+        cout << "Cod. do cargo do funcionario: ";
+        cin >> cargo;
+        cout << "Salario: ";
+        cin >> salario;
+
+        if (cargo == 101)
+        {
+            novoSalario = salario * 1.10;
+        }
+        else if (cargo == 102)
+        {
+            novoSalario = salario * 1.20;
+        }
+        else
+        {
+            novoSalario = salario * 1.40;
+        }
+
+        cout << fixed << setprecision(2);
+        cout << "Salario antigo: " << salario << endl;
+        cout << "Salario novo: " << novoSalario << endl;
+
+        cout << "Deseja continuar (S/N)? ";
+        cin >> continuar;
+
+    } while (continuar == 'S' || continuar == 's');
+
+    cout << "Programa encerrado!";
+
+    return 0;
+}
